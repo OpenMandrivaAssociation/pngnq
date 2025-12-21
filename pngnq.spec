@@ -7,6 +7,11 @@ Group:		Graphics
 URL:		https://pngnq.sourceforge.net/
 Source0:	http://dl.sf.net/%{name}/%{name}-%{version}.tar.gz
 Patch0:		pngnq-libpng15.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(libpng)
 
 %description
