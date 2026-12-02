@@ -1,7 +1,7 @@
 Name:		pngnq
 Summary:	Tool for quantizing PNG images in RGBA format
 Version:	1.1
-Release:	4
+Release:	5
 License:	BSD with advertising and MIT and BSD
 Group:		Graphics
 URL:		https://pngnq.sourceforge.net/
